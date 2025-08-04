@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zanzibar avec Amour</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #008080;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav {
+      background: #006666;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #006666;
+    }
+    .cta {
+      background-color: #008080;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Zanzibar avec Amour</h1>
+    <p>Votre guide francophone pour découvrir Zanzibar autrement</p>
+  </header>
+
+  <nav>
+    <a href="#presentation">À propos</a>
+    <a href="#excursions">Excursions</a>
+    <a href="#conseils">Conseils</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="presentation">
+    <h2>Qui suis-je ?</h2>
+    <p>Je suis un guide local francophone passionné par Zanzibar. Mon objectif est de vous faire découvrir l'île avec amour, à travers des expériences authentiques, humaines et inoubliables.</p>
+  </section>
+
+  <section id="excursions">
+    <h2>Nos excursions</h2>
+    <ul>
+      <li>Visite de Stone Town - patrimoine historique et culturel</li>
+      <li>Safari Blue - journée en mer avec barbecue sur un banc de sable</li>
+      <li>Forêt de Jozani - à la rencontre des singes colobes rouges</li>
+      <li>Tour des épices - une expérience sensorielle unique</li>
+    </ul>
+  </section>
+
+  <section id="conseils">
+    <h2>Conseils pratiques</h2>
+    <p>Quand partir ? Comment s'habiller ? Que faut-il savoir avant de voyager ? Découvrez tous nos conseils pour préparer votre séjour à Zanzibar en toute sérénité.</p>
+  </section>
+
+  <section class="cta">
+    <h2>Prêt à explorer Zanzibar avec amour ?</h2>
+    <p>Contactez-moi pour planifier vos aventures !</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email : contact@zanzibar-avec-amour.com</p>
+    <p>WhatsApp : +255 XXX XXX XXX</p>
+    <p>Instagram : @zanzibar_avec_amour</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Zanzibar avec Amour. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
